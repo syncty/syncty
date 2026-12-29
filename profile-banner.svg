@@ -1,64 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 450" width="1280" height="450" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
   <title id="title">syncty · Reverse Engineer</title>
-  <desc id="desc">C++, Lua, and C#. Dark graphite banner with an emerald ASCII ring.</desc>
+  <desc id="desc">Graphite banner with the name syncty and an exploded isometric circuit in emerald.</desc>
   <defs>
-    <radialGradient id="ground" cx="79%" cy="47%" r="72%">
-      <stop stop-color="#1d4036"/><stop offset=".48" stop-color="#111e1e"/><stop offset="1" stop-color="#101415"/>
-    </radialGradient>
-    <linearGradient id="ink" x1="845" y1="70" x2="1140" y2="401" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#d9ffac"/><stop offset=".46" stop-color="#9dfaaf"/><stop offset="1" stop-color="#448478"/>
-    </linearGradient>
-    <linearGradient id="trace" x1="620" x2="1224" y1="35" y2="35" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#84c3ab" stop-opacity="0"/><stop offset=".65" stop-color="#84c3ab" stop-opacity=".22"/><stop offset="1" stop-color="#84c3ab" stop-opacity=".10"/>
-    </linearGradient>
-    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
-      <path d="M27 0H0V27" fill="none" stroke="#9fdfc0" stroke-opacity=".16"/>
-    </pattern>
+    <linearGradient id="base" x2="1" y2=".72"><stop stop-color="#0c1012"/><stop offset="1" stop-color="#111c1a"/></linearGradient>
+    <radialGradient id="glow" cx="75%" cy="47%" r="58%"><stop stop-color="#3d7857" stop-opacity=".30"/><stop offset=".62" stop-color="#234736" stop-opacity=".17"/><stop offset="1" stop-color="#162121" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x2="1" y2="1"><stop stop-color="#adf7c5"/><stop offset=".55" stop-color="#5eaa83"/><stop offset="1" stop-color="#8ce1bc"/></linearGradient>
+    <linearGradient id="layer0" x2="1" y2="1"><stop stop-color="#11211f"/><stop offset=".6" stop-color="#20372d"/><stop offset="1" stop-color="#13312b"/></linearGradient>
+    <linearGradient id="layer1" x2="1" y2="1"><stop stop-color="#172927"/><stop offset=".65" stop-color="#233b30"/><stop offset="1" stop-color="#1c4538"/></linearGradient>
+    <linearGradient id="layer2" x2="1" y2="1"><stop stop-color="#19352e"/><stop offset=".56" stop-color="#2c503b"/><stop offset="1" stop-color="#285443"/></linearGradient>
+    <linearGradient id="dots" x1="570" x2="1250" y1="70" y2="70" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".50" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient>
+    <mask id="fade"><rect width="1280" height="430" fill="url(#dots)"/></mask>
+    <pattern id="field" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9edab8" opacity=".26"/></pattern>
+    <radialGradient id="chip" r="60%"><stop stop-color="#536f44"/><stop offset="1" stop-color="#233928"/></radialGradient>
   </defs>
-  <rect x="1" y="1" width="1278" height="448" rx="25" fill="url(#ground)" stroke="#315047" stroke-width="2"/>
-  <rect x="668" y="28" width="565" height="394" fill="url(#grid)" opacity=".55"/>
-  <path d="M68 68h1144M68 382h1144" stroke="#7aa693" stroke-opacity=".36"/>
-  <path d="M68 68h70m1004 314h70" stroke="#baff9b" stroke-width="2" stroke-linecap="round"/>
-  <path d="M620 96h96l33 33h80m300 191h32l30-30h42" fill="none" stroke="url(#trace)"/>
-  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="url(#ink)" xml:space="preserve">
-    <text x="982" y="69" textLength="153" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%##xx</text>
-    <text x="937" y="82" textLength="234" lengthAdjust="spacingAndGlyphs">%%%%%%%%%%%%%@@@@@%%%###x=</text>
-    <text x="910" y="95" textLength="279" lengthAdjust="spacingAndGlyphs">@%%%%%#####%%%%%%@@@@@@@%%%#x*+</text>
-    <text x="883" y="108" textLength="324" lengthAdjust="spacingAndGlyphs">@@%%%####xxxx#####%%%@@@@@@@@%%##x+:</text>
-    <text x="865" y="121" textLength="351" lengthAdjust="spacingAndGlyphs">@@%%##xxxx****xx#####%%%@@@@@@@@%%#x*+-</text>
-    <text x="847" y="134" textLength="378" lengthAdjust="spacingAndGlyphs">@@%##xx***++++*****xxx##%%%@@@@@@@%%##x*=:</text>
-    <text x="838" y="147" textLength="396" lengthAdjust="spacingAndGlyphs">@%%##x**+==-=======++***x#%%%@@@@@@%%##x*+-,</text>
-    <text x="820" y="160" textLength="423" lengthAdjust="spacingAndGlyphs">@@%%#x**+=-:::::::::::-==++*x#%@@@@@@%%#xx*+=,,</text>
-    <text x="811" y="173" textLength="432" lengthAdjust="spacingAndGlyphs">@@%%#x*+=-:,,,,,,,,,,,,,,,,-=+x#%@@@@@%%%#x*+=:,</text>
-    <text x="802" y="186" textLength="441" lengthAdjust="spacingAndGlyphs">@@%%#xx*=-:,,,,,,,,,,,,,,,   ,,=*%@@@@%%%#x**+-:,</text>
-    <text x="793" y="199" textLength="450" lengthAdjust="spacingAndGlyphs">@@@%#xx*+=:,,,,,,,,,,             #@@@@%%##x*+=-,,</text>
-    <text x="793" y="212" textLength="459" lengthAdjust="spacingAndGlyphs">@@%%##x*=-,,,,,,,,                @@@@%%##xx++=:,,,</text>
-    <text x="784" y="225" textLength="468" lengthAdjust="spacingAndGlyphs">@@@%%#xx*=-,,,,,,                 @@@%%%##xx*+=-:,,,</text>
-    <text x="784" y="238" textLength="459" lengthAdjust="spacingAndGlyphs">@@@%%%#x*+-,,,,,                @@@@%%###x**++-:,,,</text>
-    <text x="775" y="251" textLength="468" lengthAdjust="spacingAndGlyphs">@@@@@%%#xx*+=,,,               %@@@%%%###xx*+=-:,,,,</text>
-    <text x="775" y="264" textLength="468" lengthAdjust="spacingAndGlyphs">@@@@@@%%##xx*+=             %%%%%%%%####x**+==-:,,,,</text>
-    <text x="775" y="277" textLength="459" lengthAdjust="spacingAndGlyphs">@@@@@@@%%%%####xx*     #%%%%%%%%%%%##xxx**+=-::,,,,</text>
-    <text x="775" y="290" textLength="459" lengthAdjust="spacingAndGlyphs">%@@@@@@@%%%%%%%%%%%%%%%%%%%%%%%%####xx**++=-:,,,,,,</text>
-    <text x="775" y="303" textLength="450" lengthAdjust="spacingAndGlyphs">%@@@@@@@@@@%%%%%%%%%%%%%%%%%%#####xxx**+==-:,,,,,,</text>
-    <text x="775" y="316" textLength="441" lengthAdjust="spacingAndGlyphs">#%%@@@@@@@@@%%%%%%%%%%%%%%%####xxx***++=---:,,,,,</text>
-    <text x="784" y="329" textLength="423" lengthAdjust="spacingAndGlyphs">#%%%@%%%%%%%%%%%%%%%%%######xxx***++==--,,,,,,,</text>
-    <text x="793" y="342" textLength="405" lengthAdjust="spacingAndGlyphs">#%%%%%%%%%%%%%%%#######xxxx****+++==-:,,,,,,,</text>
-    <text x="793" y="355" textLength="387" lengthAdjust="spacingAndGlyphs">x##%#%%%###########xxxxxx***++++=--::,,,,,,</text>
-    <text x="802" y="368" textLength="369" lengthAdjust="spacingAndGlyphs">*x#############xxxxxx****+++==--:,,,,,,,,</text>
-    <text x="811" y="381" textLength="342" lengthAdjust="spacingAndGlyphs">=**xxxxxxxxxxxxx*****++++==-::,,,,,,,,</text>
-    <text x="829" y="394" textLength="306" lengthAdjust="spacingAndGlyphs">=+************++++===---:,,,,,,,,,</text>
-    <text x="847" y="407" textLength="261" lengthAdjust="spacingAndGlyphs">-==++++++++===----::,,,,,,,,,</text>
-    <text x="874" y="420" textLength="198" lengthAdjust="spacingAndGlyphs">:::----::::,,,,,,,,,,,</text>
-    <text x="919" y="433" textLength="108" lengthAdjust="spacingAndGlyphs">,,,,,,,,,,,,</text>
+  <rect x="1" y="1" width="1278" height="428" rx="25" fill="url(#base)" stroke="#365147" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="426" rx="24" fill="url(#glow)"/>
+  <rect x="550" y="30" width="694" height="370" fill="url(#field)" mask="url(#fade)"/>
+  <path d="M37 67V37h30m1144 0h32v30M37 363v30h30m1144 0h32v-30" fill="none" stroke="#8bba9e" stroke-opacity=".45" stroke-linecap="round"/>
+  <path d="M78 337h396" stroke="#36493f"/>
+  <path d="M78 337h57" stroke="#b8f49f" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke="#8ee8ac" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"><path d="M918 55 L918 213M1185 146 L1185 304M972 225 L972 383M705 134 L705 292"/></g>
+  <g>
+    <path d="M1225 306 L977 397 L666 291 L666 298 L977 404 L1225 313Z" fill="#17312b" stroke="#529576" stroke-opacity="0.25"/>
+    <path d="M914 200 L1225 306 L977 397 L666 291Z" fill="url(#layer0)" stroke="url(#edge)" stroke-opacity="0.52" stroke-width="1.15"/>
+    <path d="M948 211 L700 302M886 210 L1197 316M983 223 L735 314M858 220 L1169 326M1017 235 L769 326M831 230 L1142 336M1052 247 L804 338M803 240 L1114 346M1086 258 L838 349M776 250 L1087 356M1121 270 L873 361M748 260 L1059 366M1155 282 L907 373M721 270 L1032 376M1190 294 L942 385M693 280 L1004 386" fill="none" stroke="#9cebb4" stroke-opacity="0.12" stroke-width=".8"/>
+    <path d="M918 213 L1185 304 L972 383 L705 292Z" fill="none" stroke="#8edda7" stroke-opacity="0.26" stroke-width=".9"/>
+    <circle cx="918" cy="213" r="1.5" fill="#719f88"/><circle cx="1185" cy="304" r="1.5" fill="#719f88"/><circle cx="972" cy="383" r="1.5" fill="#719f88"/><circle cx="705" cy="292" r="1.5" fill="#719f88"/>
   </g>
-  <circle cx="74" cy="118" r="5" fill="#baff9b"/>
-  <text x="96" y="125" fill="#bdfab0" font-family="Consolas, Menlo, monospace" font-size="23" font-weight="700" letter-spacing="3">REVERSE ENGINEER</text>
-  <text x="67" y="267" fill="#f2faef" font-family="Segoe UI, Arial, sans-serif" font-size="144" font-weight="730" letter-spacing="-8">syncty</text>
-  <path d="M75 283h64" stroke="#baff9b" stroke-width="3" stroke-linecap="round"/>
-  <g fill="#172821" stroke="#496951">
-    <rect x="73" y="313" width="83" height="43" rx="9"/><rect x="167" y="313" width="83" height="43" rx="9"/><rect x="261" y="313" width="69" height="43" rx="9"/>
+  <g>
+    <path d="M1225 227 L977 318 L666 212 L666 219 L977 325 L1225 234Z" fill="#17312b" stroke="#529576" stroke-opacity="0.25"/>
+    <path d="M914 121 L1225 227 L977 318 L666 212Z" fill="url(#layer1)" stroke="url(#edge)" stroke-opacity="0.69" stroke-width="1.15"/>
+    <path d="M948 132 L700 223M886 131 L1197 237M983 144 L735 235M858 141 L1169 247M1017 156 L769 247M831 151 L1142 257M1052 168 L804 259M803 161 L1114 267M1086 179 L838 270M776 171 L1087 277M1121 191 L873 282M748 181 L1059 287M1155 203 L907 294M721 191 L1032 297M1190 215 L942 306M693 201 L1004 307" fill="none" stroke="#9cebb4" stroke-opacity="0.12" stroke-width=".8"/>
+    <path d="M918 134 L1185 225 L972 304 L705 213Z" fill="none" stroke="#8edda7" stroke-opacity="0.26" stroke-width=".9"/>
+    <circle cx="918" cy="134" r="1.5" fill="#719f88"/><circle cx="1185" cy="225" r="1.5" fill="#719f88"/><circle cx="972" cy="304" r="1.5" fill="#719f88"/><circle cx="705" cy="213" r="1.5" fill="#719f88"/>
   </g>
-  <g fill="#ddece0" font-family="Consolas, Menlo, monospace" font-size="23" font-weight="700" text-anchor="middle">
-    <text x="114.5" y="342">C++</text><text x="208.5" y="342">Lua</text><text x="295.5" y="342">C#</text>
+  <g>
+    <path d="M1225 148 L977 239 L666 133 L666 140 L977 246 L1225 155Z" fill="#244939" stroke="#529576" stroke-opacity="0.55"/>
+    <path d="M914 42 L1225 148 L977 239 L666 133Z" fill="url(#layer2)" stroke="url(#edge)" stroke-opacity="1" stroke-width="1.7"/>
+    <path d="M939 50 L691 141M893 49 L1204 155M965 59 L717 150M872 57 L1183 163M991 68 L743 159M852 64 L1163 170M1017 77 L769 168M831 72 L1142 178M1043 86 L795 177M810 79 L1121 185M1069 95 L821 186M790 87 L1101 193M1095 103 L847 194M769 95 L1080 201M1121 112 L873 203M748 102 L1059 208M1147 121 L899 212M728 110 L1039 216M1173 130 L925 221M707 117 L1018 223M1199 139 L951 230M686 125 L997 231" fill="none" stroke="#9cebb4" stroke-opacity="0.22" stroke-width=".8"/>
+    <path d="M918 55 L1185 146 L972 225 L705 134Z" fill="none" stroke="#8edda7" stroke-opacity="0.55" stroke-width=".9"/>
+    <circle cx="918" cy="55" r="2.3" fill="#c3ffc0"/><circle cx="1185" cy="146" r="2.3" fill="#c3ffc0"/><circle cx="972" cy="225" r="2.3" fill="#c3ffc0"/><circle cx="705" cy="134" r="2.3" fill="#c3ffc0"/>
   </g>
+  <path d="M918 55 L918 213M1185 146 L1185 304M972 225 L972 383M705 134 L705 292" fill="none" stroke="#a8f4bd" stroke-opacity=".38" stroke-dasharray="3 8"/>
+  <path d="M882 73 L929 89 L891 102 L932 116M787 105 L831 120 L855 111 L902 127M749 135 L799 152 L854 132 L888 143M1139 150 L1083 131 L1034 149 L1003 139M1063 187 L1010 169 L1022 165 L988 153M967 209 L914 191 L971 170 L937 158M1055 104 L1006 122 L993 118 L971 126M840 174 L879 160 L889 163 L916 153" fill="none" stroke="#c2fbae" stroke-opacity=".83" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="882" cy="73" r="2.45" fill="#d5ffc4"/><circle cx="787" cy="105" r="2.45" fill="#d5ffc4"/><circle cx="749" cy="135" r="2.45" fill="#d5ffc4"/><circle cx="1139" cy="150" r="2.45" fill="#d5ffc4"/><circle cx="1063" cy="187" r="2.45" fill="#d5ffc4"/><circle cx="967" cy="209" r="2.45" fill="#d5ffc4"/><circle cx="1055" cy="104" r="2.45" fill="#d5ffc4"/><circle cx="840" cy="174" r="2.45" fill="#d5ffc4"/>
+  <path d="M962 114 L949 119M885 142 L872 147M911 113 L927 118M1008 146 L1023 151M980 120 L968 125M903 149 L891 153M896 118 L912 123M993 151 L1008 156M999 127 L987 131M922 155 L910 160M882 124 L897 129M978 157 L994 162M1018 133 L1005 138M941 161 L928 166M867 129 L882 134M963 162 L979 167" stroke="#d5ffc4" stroke-width="1.55" stroke-linecap="round"/>
+  <path d="M937 114 L1018 142 L953 166 L872 138Z" fill="url(#chip)" stroke="#d6ffc3" stroke-width="1.8"/>
+  <path d="M940 125 L987 141 L950 155 L903 139Z" fill="none" stroke="#b2e89c" stroke-opacity=".8"/>
+  <path d="M906 139 L984 141" stroke="#d6ffc3" stroke-width="2" stroke-linecap="round"/>
+  <g fill="none" stroke="#b7f5a1" stroke-linecap="round" stroke-width="2.3"><path d="M79 111l12 10-12 10m21 0h13"/></g>
+  <text x="128" y="129" fill="#b7f5a1" font-family="Consolas, Menlo, monospace" font-size="25" font-weight="700" letter-spacing="3">REVERSE ENGINEER</text>
+  <text x="68" y="277" fill="#f0faf2" font-family="Segoe UI, Arial, sans-serif" font-size="157" font-weight="750" letter-spacing="-8">syncty</text>
 </svg>
