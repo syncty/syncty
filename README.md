@@ -1,5 +1,8 @@
 ![syncty — Reverse Engineer](./profile-banner.svg)
 
-I analyze compiled software and trace its behavior at runtime.
+![Languages: C++, Lua, and C#](./stack.svg)
 
-**Languages** &nbsp; `C++` · `Lua` · `C#`
+## Focus
+
+- **Static analysis** · Reading disassembly and following control flow.
+- **Runtime analysis** · Tracing execution and inspecting program state.
